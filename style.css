@@ -92,10 +92,10 @@ header.rolado .logo {
 
 div.header-body {
     display: flex;
-    padding-bottom: 15px;
     align-items: center;
-
     justify-content: space-between;
+
+    padding-bottom: 15px;
 }
 
 img.logo {
@@ -108,17 +108,17 @@ img.logo {
 }
 
 button.icon-btn {
+    display: flex;
+
     background: none;
     border: none;
     color: var(--preto);
-
-    display: flex;
 }
 
 .icon-btn a {
     margin-left: 20px;
 
-    color: black;
+    color: var(--preto);
 }
 
 .icon-btn:hover, .icon-btn > a:hover {
@@ -149,11 +149,10 @@ button #icon-carrinho {
 
 nav.header_foot {
     display: flex;
+    justify-content: center;
 
     padding: 25px;
     gap: 30px;
-
-    justify-content: center;
 
     transition: padding 0.3s ease;
 }
@@ -170,10 +169,6 @@ p > a {
 
 p > a:hover {
     color: var(--shadow-dark);
-}
-
-header.rolado div.header_foot {
-    padding: 15px;
 }
 
 
@@ -484,6 +479,7 @@ nav.insta {
 }
 
 nav.insta a {
+    font-size: 1.2em;
     color: var(--branco);
     transition: color 0.2s;
 }
