@@ -22,7 +22,7 @@
 
 @media screen and (max-width: 600px){
     main {
-        width: 350px;
+        width: 380px;
     }
 
     section.conteiner-compra {
@@ -338,7 +338,7 @@ article {
 h2.nome-produto {
     padding: 45px 0px 10px 5px;
     border-bottom: solid;
-    margin: 20px 10px 20px 10px;
+    margin: 20px 10px;
 
     font-family: "Montserrat", sans-serif;
     font-size: 1.08em;
@@ -408,8 +408,7 @@ div.miniaturas {
 }
 
 img.thumb {
-    padding: 5px;
-    border: 1px solid #ddd;
+    padding: 2px;
 
     width: 80px;
     object-fit: cover;
@@ -475,13 +474,16 @@ button.icon-carrinho {
     display: flex;
     align-items: center;
 
-    padding-inline: 10px;
     border-radius: 5px;
     border: none;
     background-color: #c99d5b;
     color: #fff;
 
     cursor: pointer;
+}
+
+#carrinho {
+    margin-inline: 10px;
 }
 
 p.ende {

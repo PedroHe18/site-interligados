@@ -9,7 +9,11 @@
 
 @import url("https://use.typekit.net/rzd6oly.css");
 
-
+@media screen and (min-width: 600px){
+    main {
+        max-width: 958px;
+    }
+}
 
 @media screen and (max-width: 600px){
     main {
@@ -305,11 +309,10 @@ button.btn-finalizar:hover {
 
 
 main {
-    max-width: 958px;
-    margin: 0 auto;
-
     padding: 20px;
     padding-bottom: 8rem;
+
+    margin: 0 auto;
 }
 
 

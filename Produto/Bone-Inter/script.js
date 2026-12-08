@@ -21,13 +21,3 @@ btnCarrinho.addEventListener('click', () => {
 fecharCarrinho.addEventListener('click', () => {
   carrinhoSidebar.classList.remove('aberto')
 })
-
-// Troca de imagens
-function mudarImagem(miniaturas) {
-  document.getElementById('img-zoom').src = miniaturas.src;
-
-  let thumbs = document.querySelectorAll('.thumb');
-  thumbs.forEach(t => t.classList.remove('active'));
-
-  miniaturas.classList.add('active');
-}
