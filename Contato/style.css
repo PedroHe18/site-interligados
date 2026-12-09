@@ -31,6 +31,7 @@
     --preto: #000;
     --fundo-principal: #fffbf8;
     --fundo-footer: #505050b0;
+    --fundo-laranja-destaque: #e4a13c;
     --degrade-escuro: #eb9c4c0d;
     --degrade-claro: #e28e1126;
     --texto-principal: #664411;
@@ -430,13 +431,18 @@ input.enviar {
     padding: 15px;
 
     border: none;
-    background-color: #e28e11;
-    color: #382304;
+    background-color: var(--preco);
+    color: var(--branco);
     border-radius: 5px;
 
     width: 100%;
 
     cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+input.enviar:hover {
+    background-color: var(--fundo-laranja-destaque);
 }
 
 
