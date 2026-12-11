@@ -19,6 +19,11 @@
     main {
         width: 350px;
     }
+
+    article.main-box {
+        flex-flow: column nowrap;
+        gap: 50px;
+    }
 }
 
 
@@ -310,7 +315,6 @@ button.btn-finalizar:hover {
 
 main {
     padding: 20px;
-    padding-bottom: 8rem;
 
     margin: 0 auto;
     max-width: 958px;
@@ -320,13 +324,14 @@ main {
 section.box {
     padding: 30px 20px;
 
-    background-color: var(--fundo-principal);
     border-radius: 8px;
+    background-color: var(--fundo-principal);
     box-shadow: 0px 0px 10px 2px var(--shadow);
 }
 
 div.header-box {
     padding-bottom: 30px;
+
     text-align: center;
 }
 
@@ -342,6 +347,8 @@ div.header-box h2 {
 
 article.main-box {
     display: flex;
+    flex-flow: row wrap;
+    justify-content: space-around;
 }
 
 section.meus-pedidos {
@@ -349,8 +356,6 @@ section.meus-pedidos {
     flex-flow: column nowrap;
     align-items: center;
     gap: 20px;
-
-    width: 50%;
 }
 
 h3 {
@@ -361,12 +366,19 @@ h3 {
 div.pedidos {
     display: flex;
     flex-flow: column-reverse nowrap;
+    gap: 10px;
 }
 
 div.info-pedido{
     display: flex;
     flex-flow: row nowrap;
     gap: 20px;
+
+    padding: 5px;
+
+    border: 1px solid var(--shadow);
+
+    cursor: pointer;
 }
 
 div.info-produto {
@@ -381,15 +393,15 @@ section.box-dados {
     flex-flow: column nowrap;
     align-items: center;
     gap: 20px;
-
-    width: 50%;
 }
 
 div.dados-pessoais {
     display: flex;
     flex-flow: column nowrap;
     gap: 5px;
+
     height: 100%;
+
     text-align: left;
 }
 
