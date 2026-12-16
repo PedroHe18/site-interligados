@@ -259,6 +259,64 @@ div.carrinho-produtos {
 }
 
 
+    /* -=-=-=-=-=- Parte JS -=-=-=-=-=- */
+
+
+.item-carrinho {
+    display: flex;
+    gap: 12px;
+
+    padding-bottom: 15px;
+    margin-bottom: 15px;
+
+    border-bottom: 1px solid var(--linha-divisao);
+}
+
+.item-carrinho img {
+    width: 75px;
+    height: 90px;
+
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.info-carrinho {
+    display: flex;
+    flex-flow: column nowrap;
+    gap: 8px;
+    flex: 1;
+}
+
+.info-carrinho h3 {
+    color: var(--texto-principal-invert);
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.info-carrinho p {
+    font-size: 13px;
+}
+
+.quantidade {
+    display: flex;
+    align-items: center;
+    margin-left: 5px;
+}
+
+.info-carrinho button {
+    padding: 4px 8px;
+
+    background-color: var(--branco);
+    border: none;
+
+    cursor: pointer;
+}
+
+.info-carrinho > button {
+    width: 75px;
+}
+
+
         /* ---- Rodapé do carrinho ---- */
 
 
@@ -358,7 +416,7 @@ section.meus-pedidos {
     gap: 20px;
 }
 
-h3 {
+section > h3 {
     font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
     color: var(--texto-principal);
 }

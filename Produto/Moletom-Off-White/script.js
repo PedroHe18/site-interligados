@@ -9,19 +9,6 @@ window.addEventListener('scroll', function() {
   }
 })
 
-// Expandir menu da sacola
-const btnCarrinho = document.getElementById('btn-carrinho')
-const carrinhoSidebar = document.getElementById('carrinho-sidebar')
-const fecharCarrinho = document.getElementById ('fechar-carrinho')
-
-btnCarrinho.addEventListener('click', () => {
-  carrinhoSidebar.classList.add('aberto')
-})
-
-fecharCarrinho.addEventListener('click', () => {
-  carrinhoSidebar.classList.remove('aberto')
-})
-
 // Troca de imagens
 function mudarImagem(miniaturas) {
   const imgZoom = document.getElementById('img-zoom');
