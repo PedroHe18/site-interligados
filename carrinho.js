@@ -55,12 +55,25 @@ function adicionarCarrinho() {
             .trim()
     );
 
-    const imagem = imagemElemento.src;
-
-    // Identificador único do produto
     const artigo = nomeElemento.closest('article');
+    const imagem = artigo.dataset.imagemCarrinho;
 
-    const id = artigo?.dataset.produtoId || nome;
+    // Capturar tamanho, se houver seleção na página
+    const seletorTamanho = document.getElementById('tamanho-produto');
+
+    const tamanho = seletorTamanho ? seletorTamanho.value : 'Único';
+
+    // Exigir escolha de tamanho quando houver seletor
+    if (seletorTamanho && tamanho === '') {
+        alert('Por favor, selecione um tamanho.');
+        return;
+    }
+
+    const idProduto = artigo?.dataset.produtoId || nome;
+
+    // Identificar produto + tamanho
+    const id = `${idProduto}-${tamanho}`;
+
 
     if (!Number.isFinite(preco)) {
         console.error('Preço inválido:', textoPreco);
@@ -83,6 +96,7 @@ function adicionarCarrinho() {
             nome: nome,
             preco: preco,
             imagem: imagem,
+            tamanho: tamanho,
             quantidade: 1
         });
 
@@ -144,6 +158,12 @@ function atualizarCarrinho() {
         const nome = document.createElement('h3');
         nome.textContent = produto.nome;
 
+        const tamanhoProduto = document.createElement('p');
+
+        if (produto.tamanho && produto.tamanho !== 'Único') {
+            tamanhoProduto.textContent = `Tamanho: ${produto.tamanho}`;
+        }
+
         const preco = document.createElement('p');
         preco.textContent =
             `R$ ${produto.preco.toFixed(2).replace('.', ',')}`;
@@ -171,7 +191,13 @@ function atualizarCarrinho() {
 
         quantidade.append(diminuir, numero, aumentar);
 
-        info.append(nome, preco, quantidade, remover);
+        info.append(nome);
+
+        if (produto.tamanho && produto.tamanho !== 'Único') {
+            info.append(tamanhoProduto);
+        }
+
+        info.append(preco, quantidade, remover);
 
         item.append(imagem, info);
 

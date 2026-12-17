@@ -43,6 +43,7 @@
     --texto-principal-invert: #664411dc;
     --texto-claro: #332f29bb;
     --preco: #e28e11;
+    --botoes: #c99d5b;
     --shadow: #00000038;
     --shadow-dark: #00000049;
     --shadow-nav: #63310031;
@@ -458,6 +459,29 @@ p.parcela {
     font-family: "Montserrat", sans-serif;
     font-size: 0.7rem;
     font-weight: 400;
+}
+
+.selecao-tamanho {
+    display: flex;
+    flex-flow: row nowrap;
+    align-items: center;
+    gap: 8px;
+
+    margin-top: 20px;
+
+    font-family: "Montserrat", sans-serif;
+    font-size: 14px;
+}
+
+#tamanho-produto {
+    width: 100px;
+    padding: 5px;
+
+    border: 1px solid var(--botoes);
+    border-radius: 5px;
+
+    background-color: white;
+    cursor: pointer;
 }
 
 div.box-comprar {
